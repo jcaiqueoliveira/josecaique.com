@@ -30,8 +30,3 @@ I'm passionate about building products that push me out of my comfort zone and f
 ## Resume
 
 📄 **[Download Resume](/resume-jose-caique.pdf)** (PDF)
-
-## This Blog
-
-This blog is built with [Hugo](https://gohugo.io/) and uses the [Console theme](https://github.com/mrmierzejewski/hugo-theme-console/).
-

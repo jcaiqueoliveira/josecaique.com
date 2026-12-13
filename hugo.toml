@@ -10,7 +10,7 @@ disableHugoGeneratorInject = false
 enableEmoji = true
 
 [params]
-description = "Senior Mobile Engineer with 9+ years experience in Android development, Kotlin Multiplatform, cross-platform solutions, and technical leadership. Remote work specialist."
+description = "Staff Mobile Engineer with 10+ years delivering high-quality native apps used by millions of users."
 favicon = "/img/favicon.ico"
 customCSS = ["/css/custom.css"]
 
